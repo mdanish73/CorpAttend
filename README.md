@@ -1,4 +1,4 @@
-# CorpAttend — Corporate Face Recognition Attendance System v2.0
+# CorpAttend — Corporate Face Recognition Attendance System
 
 A complete AI-powered corporate attendance solution with face recognition, 
 department management, check-in/check-out tracking, CSV exports, admin email 

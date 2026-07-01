@@ -4,25 +4,6 @@ A complete AI-powered corporate attendance solution with face recognition,
 department management, check-in/check-out tracking, CSV exports, admin email 
 reports, and daily WhatsApp notifications.
 
----
-
-## What's New in v2.0
-
-| Feature | Status |
-|---|---|
-| Removed student/role logic — employees only | ✅ |
-| Department table + FK on Users | ✅ |
-| Mobile number field for WhatsApp | ✅ |
-| Check-In / Check-Out buttons on Live Screening | ✅ |
-| Duplicate check-in prevention | ✅ |
-| Check-out requires prior check-in | ✅ |
-| Attendance log filters (Today / Week / Month / All) | ✅ |
-| CSV export (per range) | ✅ |
-| Email CSV to admin | ✅ |
-| Daily 7 PM WhatsApp notifications via Twilio | ✅ |
-
----
-
 ## Project Structure
 
 ```
